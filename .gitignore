@@ -1,0 +1,22 @@
+# Secrets — never commit real env files
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Per-run workspaces: cloned repos + terraform state/plans (may contain AWS
+# account details and third-party repo secrets)
+workspaces/
+
+# Terraform, wherever it appears
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform/
+
+# OS
+.DS_Store
